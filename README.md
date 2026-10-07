@@ -1,6 +1,8 @@
 # academic-library-self-service-kiosk
 Repurposing retired hardware into self-service research kiosks for an academic library.
 
+> **Note:** This repository documents the architecture and design of a production system. Implementation code is intentionally omitted since it runs on internal institutional infrastructure. What follows is the engineering case study.
+
 ## Project Overview
 
 This project was created to address a practical need within an academic library: students did not have dedicated self-service kiosks where they could independently search the library catalog, databases, and other research resources.
@@ -98,6 +100,8 @@ Because the machines only needed to run a lightweight Linux environment and web 
 
 This significantly reduced the cost of the project while also extending the useful life of existing equipment.
 
+Because all five kiosks were built from hardware already slated for disposal, the project required zero new computer purchases: five self-service kiosks for essentially the cost of staff time.
+
 ## Repeatable Deployment
 
 Once the kiosk configuration was working reliably, I standardized the installation process so the same environment could be deployed to additional computers.
@@ -128,6 +132,8 @@ The project intentionally relied heavily on open-source software, allowing the k
 ## Result
 
 The final result was a set of dedicated self-service library research kiosks created almost entirely from equipment that otherwise would have been discarded.
+
+Five kiosks are currently deployed and in daily use by students.
 
 Students gained convenient access to library search tools and research resources, while the library avoided the expense of purchasing dedicated kiosk hardware.
 
